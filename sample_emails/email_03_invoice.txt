@@ -1,0 +1,22 @@
+From: billing@stripe.com
+To: domantas@business.lt
+Subject: Your May 2026 invoice — €127.40 paid
+Date: Wed, 14 May 2026 04:15 EET
+
+Hi Domantas,
+
+We've successfully charged €127.40 to your card ending 4242 for your Stripe usage in May 2026.
+
+Invoice summary:
+  Subscription (Standard plan)     €25.00
+  Transaction fees (153 charges)  €98.40
+  Tax (LT VAT 21%)                  €4.00
+  -----------------------------------
+  Total                            €127.40
+
+Next billing date: June 14, 2026
+Payment method: Visa ending 4242
+
+View full invoice: https://dashboard.stripe.com/invoices/in_1abc
+
+Thanks for using Stripe!

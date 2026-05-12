@@ -1,0 +1,20 @@
+From: Mark Reynolds <mark@northport.io>
+To: domantas@example.com
+Subject: Interested in your automation services
+Date: Thu, 15 May 2026 09:18 EET
+
+Hi Domantas,
+
+Found your Fiverr profile through a recommendation. We're a small logistics startup (Series B, 25 people) and we're drowning in manual work moving data between Shopify, our ERP, and Slack.
+
+Specifically:
+- Every time a customer places an order, we need to: pull data from Shopify → check stock in ERP → notify warehouse on Slack → create invoice in Xero → email customer.
+- Right now this is done by hand by 2 people, takes them ~3 hours/day total.
+
+Wondering if this is something you could build. We have a budget of ~$800-1,500 for the initial build.
+
+Available for a call this week, or happy to discuss over Fiverr messages. Whichever works.
+
+Best,
+Mark
+COO, Northport

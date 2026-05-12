@@ -1,0 +1,26 @@
+From: TechCrunch Daily <newsletter@techcrunch.com>
+To: subscriber@example.com
+Subject: 🚀 Today: OpenAI raises $40B, Apple's new chip, and 5 startups to watch
+Date: Tue, 13 May 2026 06:00 EET
+
+Good morning,
+
+Here's what's happening in tech today:
+
+🔥 TOP STORY
+OpenAI has reportedly closed a $40B funding round at a $400B valuation, led by SoftBank. The deal would make it the most valuable private AI company in history.
+
+📱 APPLE
+Apple announced the M5 chip at its developer event yesterday. Up to 40% faster than M4 for AI workloads, and a 30% smaller footprint. Available in MacBook Pros starting July.
+
+💼 STARTUPS TO WATCH
+1. Lattice AI — Series B, $80M (AI-powered HR analytics)
+2. Wavelength — Seed, $5M (privacy-first chat for B2B)
+3. Lithos — Series A, $25M (carbon-negative concrete)
+4. Velora — Pre-seed, $2M (LLM ops platform)
+5. Northport — Series B, $50M (logistics automation)
+
+Read more on TechCrunch.com
+
+You're receiving this because you signed up at techcrunch.com.
+Unsubscribe: https://techcrunch.com/unsubscribe?id=abc123

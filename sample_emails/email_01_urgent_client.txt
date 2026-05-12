@@ -1,0 +1,17 @@
+From: Sarah Chen <sarah.chen@acmecorp.io>
+To: support@vendor.com
+Subject: URGENT — Production DB returning 500s
+Date: Mon, 12 May 2026 14:42 EET
+
+Hi team,
+
+We're seeing 500 errors on every write to the production database since around 14:30. Read queries seem fine but anything that touches the orders table is failing.
+
+This is impacting checkout — we're losing revenue every minute. Can someone get on this immediately?
+
+I tried restarting our app servers, no change. Looks like it's on your end.
+
+My phone: +44 7700 900123. Call me back asap.
+
+Sarah
+VP Engineering, AcmeCorp
